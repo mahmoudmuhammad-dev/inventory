@@ -1,0 +1,653 @@
+import 'package:flutter/material.dart';
+
+class AppLocalizations {
+  final Locale locale;
+  AppLocalizations(this.locale);
+
+  static AppLocalizations of(BuildContext context) {
+    return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
+  }
+
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+      _AppLocalizationsDelegate();
+
+  static final Map<String, Map<String, String>> _strings = {
+    'en': {
+      // General
+      'appName': 'Mzony',
+      'tagline': 'Track. Manage. Grow.',
+      'version': 'Version 1.0',
+      'cancel': 'Cancel',
+      'save': 'Save',
+      'delete': 'Delete',
+      'edit': 'Edit',
+      'add': 'Add',
+      'search': 'Search',
+      'confirm': 'Confirm',
+      'success': 'Success!',
+      'error': 'Error',
+      'loading': 'Loading...',
+      'noConnection': 'No Connection!',
+      'tryAgain': 'Try Again',
+      'goHome': 'Go Back Home',
+      'viewAll': 'View All',
+      'done': 'Done',
+      'back': 'Back',
+      'next': 'Next',
+      'skip': 'Skip',
+      'getStarted': 'Get Started',
+      'continue': 'Continue',
+
+      // Auth
+      'welcomeBack': 'Welcome Back',
+      'signInSubtitle': 'Sign in to manage your inventory.',
+      'createAccount': 'Create an account to manage your inventory.',
+      'emailOrPhone': 'Email or Phone',
+      'email': 'Email',
+      'password': 'Password',
+      'confirmPassword': 'Confirm Password',
+      'username': 'Username',
+      'forgotPassword': 'Forgot Password?',
+      'login': 'Login',
+      'signup': 'Sign Up',
+      'orContinueWith': 'OR CONTINUE WITH',
+      'noAccount': "Don't have an account?",
+      'haveAccount': 'Already have an account?',
+      'signUp': 'Sign Up',
+      'resetPassword': 'Reset Password',
+      'sendResetLink': 'Send Reset Link →',
+      'enterVerificationCode': 'Enter Verification Code',
+      'verificationSent': 'We have sent a 4-digit code to',
+      'verify': 'Verify',
+      'resendCode': "Didn't receive the code? Resend",
+      'secureAccount': 'Secure Your Account',
+      'passwordHint': 'Create a new, strong password to keep your inventory safe.',
+      'currentPassword': 'Current Password',
+      'newPassword': 'New Password',
+      'updateSecurity': 'Update Security',
+
+      // Onboarding
+      'onboard1Title': 'Track Inventory Seamlessly',
+      'onboard1Desc': 'Monitor stock levels in real-time and never run out of your best sellers again.',
+      'onboard2Title': 'Effortless Sales Tracking',
+      'onboard2Desc': 'Record transactions instantly and monitor your daily revenue without the headache of spreadsheets.',
+      'onboard3Title': 'View History',
+      'onboard3Desc': 'Access detailed logs of every sale and restock. Make smarter decisions by reviewing your complete inventory history.',
+
+      // Home
+      'goodMorning': 'Good Morning,',
+      'goodAfternoon': 'Good Afternoon,',
+      'goodEvening': 'Good Evening,',
+      'salesToday': 'Sales Today',
+      'totalOrders': 'Total Orders',
+      'activity': 'Activity',
+      'quickActions': 'Quick Actions',
+      'insights': 'Insights',
+      'recentActivity': 'Recent Activity',
+      'topItem': 'TOP ITEM',
+      'lowStock': 'Low Stock',
+      'createProduct': 'Create Product',
+      'viewAllProducts': 'View All Products',
+      'cart': 'Cart',
+      'viewReports': 'View Reports',
+      'soldToday': 'sold today',
+      'itemsNeed': 'Need Restock',
+
+      // Inventory
+      'inventory': 'Inventory',
+      'searchProducts': 'Search products or SKU...',
+      'inStock': 'In Stock',
+      'lowStockAlert': 'Low Stock',
+      'outOfStock': 'Out of Stock',
+      'productDetails': 'Product Details',
+      'viewHistory': 'View History',
+      'description': 'Description',
+      'sellingPrice': 'Selling Price',
+      'costPrice': 'Cost Price',
+      'skuBarcode': 'SKU/Barcode',
+      'currentQuantity': 'Current Quantity',
+      'restock': 'Restock',
+      'editProduct': 'Edit Product',
+      'addProduct': 'New Product',
+      'uploadPhoto': 'Upload Photo',
+      'tapToAddImage': 'Tap to add product image',
+      'productName': 'Product Name',
+      'model': 'Model',
+      'country': 'Country',
+      'category': 'Category',
+      'selectCategory': 'Select category',
+      'initialCost': 'Initial Cost',
+      'details': 'Details',
+      'addDescription': 'Add product description...',
+      'createProduct2': 'Create Product',
+      'saveChanges': 'Save Changes',
+      'deleteProduct': 'Delete Product',
+      'confirmDelete': 'Are you sure you want to delete this product?',
+
+      // Restock
+      'restockItem': 'Restock Item',
+      'quantityAdded': 'Quantity Added',
+      'costPerUnit': 'Cost Price (Per Unit)',
+      'supplier': 'Supplier',
+      'date': 'Date',
+      'newStockCount': 'New Stock Count',
+      'totalInvestment': 'Total Investment',
+      'confirmRestock': 'Confirm Restock →',
+
+      // Sales / Cart
+      'sellingList': 'Selling List',
+      'emptyCart': 'Empty Cart',
+      'confirmSelling': 'Confirm Selling →',
+      'checkout': 'Checkout',
+      'totalAmount': 'Total Amount',
+      'discount': 'Discount',
+      'confirmSale': 'Confirm Sale',
+      'newTransaction': 'New Transaction',
+      'itemDetails': 'Item Details',
+      'transactionDetails': 'Transaction Details',
+      'quantity': 'Quantity',
+      'additionalInfo': 'Additional Info',
+      'customerName': 'Customer Name (optional)',
+      'subtotal': 'Subtotal',
+
+      // History
+      'recentActivityTitle': 'Recent Activity',
+      'all': 'All',
+      'sales': 'Sales',
+      'purchases': 'Purchases',
+      'adjustments': 'Adjustments',
+      'history': 'History',
+      'totalSold': 'Total Sold',
+      'avgPrice': 'Avg. Price',
+      'restockDate': 'Restock',
+      'saleCompleted': 'Sale Completed',
+      'restockReceived': 'Restock Received',
+      'profit': 'Profit',
+      'soldBy': 'Sold by',
+      'addedBy': 'Added by',
+
+      // Notifications
+      'notifications': 'Notifications',
+      'clearAll': 'Clear All',
+      'unread': 'Unread',
+      'archived': 'Archived',
+      'unreadAlerts': 'Unread Alerts',
+      'earlier': 'Earlier',
+      'allCaughtUp': 'All Caught Up',
+      'lowStockAlert2': 'Low Stock Alert',
+      'newOrder': 'New Order',
+      'restockSuccess': 'Restock Successful',
+      'systemUpdate': 'System Update',
+      'orderDelivered': 'Order Delivered',
+
+      // Analytics
+      'analytics': 'Analytics',
+      'totalRevenue': 'Total Revenue',
+      'itemsSold': 'Items Sold',
+      'inStockCount': 'In Stock',
+      'last7Days': 'Last 7 Days',
+      'allTime': 'All Time',
+      'last30Days': 'Last 30 Days',
+      'salesTrend': 'Sales Trend',
+      'bestSellingItems': 'Best Selling Items',
+      'unitsSold': 'units sold',
+
+      // Suppliers
+      'suppliers': 'Suppliers',
+      'activePartners': 'Active Partners',
+      'newSupplier': '+ New Supplier',
+      'addNewPartner': 'Add New Partner',
+      'basicInfo': 'Basic Info',
+      'companyName': 'Company Name',
+      'contactPerson': 'Contact Person Name',
+      'paymentOption': 'Payment Option',
+      'cashOnDelivery': 'Cash On Delivery',
+      'communication': 'Communication',
+      'whatsappNumber': 'WhatsApp Number',
+      'emailAddress': 'Email Address',
+      'savePartner': 'Save Partner',
+
+      // Categories
+      'categories': 'Categories',
+      'addNew': 'Add New',
+      'items': 'items',
+      'labelColor': 'Label Color',
+      'categoryName': 'Category Name',
+      'saveCategory': 'Save Category',
+      'addCategory': 'Add Category',
+
+      // Profile
+      'myProfile': 'My Profile',
+      'inventoryManager': 'Inventory Manager',
+      'totalSales': 'Total Sales',
+      'totalItems': 'Items',
+      'member': 'Member',
+      'contactInformation': 'Contact Information',
+      'phone': 'Phone',
+      'employeeId': 'Employee ID',
+      'changePassword': 'Change Password',
+      'editProfile': 'Edit Profile',
+      'fullName': 'Full Name',
+      'jobTitle': 'Job Title',
+
+      // All Sections
+      'allSections': 'All Categories',
+      'quickRestock': 'Quick Restock',
+      'settings': 'Settings',
+      'aboutUs': 'About Us',
+
+      // Settings
+      'appSettings': 'App Settings',
+      'notifications2': 'Notifications',
+      'darkMode': 'Dark Mode',
+      'currency': 'Currency',
+      'language': 'Language',
+      'addStaffUser': 'Add New Staff User',
+      'support': 'Support',
+      'helpFaq': 'Help & FAQ',
+      'privacyPolicy': 'Privacy Policy',
+      'contactUs': 'Contact Us',
+      'logout': 'Log Out',
+      'logoutConfirm': 'Are you sure you want to log out?',
+      'yesLogout': 'Yes, Logout',
+      'exportInventory': 'Export Inventory Report',
+      'clearCache': 'Clear Cache',
+
+      // Currency
+      'selectCurrency': 'Select Currency',
+      'availableCurrencies': 'Available Currencies',
+
+      // FAQ
+      'faq': 'FAQ',
+      'knowMostAsked': 'Know the most asked questions',
+      'generalQuestions': 'General Questions',
+      'inventoryManagement': 'Inventory Management',
+      'contactSupport': 'Contact Support',
+      'stillNeedHelp': 'Still need help?',
+
+      // Staff / Admin
+      'createStaffMember': 'Create New Staff Member',
+      'emailAddress2': 'Email Address',
+      'selectAccessLevel': 'Select Access Level',
+      'staffRole': 'Staff',
+      'adminRole': 'Admin',
+      'salesOnly': 'Sales Only',
+      'fullAccess': 'Full Access',
+      'createAccount2': 'Create Account',
+      'credentialsNote': 'Credentials will be provided to the user automatically.',
+      'userManagement': 'User Management',
+      'users': 'Users',
+      'addUser': 'Add User',
+      'deleteUser': 'Delete User',
+      'changeRole': 'Change Role',
+      'confirmDeleteUser': 'Are you sure you want to delete this user?',
+      'roleChanged': 'Role changed successfully',
+      'userDeleted': 'User deleted successfully',
+      'userAdded': 'User added successfully',
+      'adminPanel': 'Admin Panel',
+      'manageUsers': 'Manage Users',
+      'role': 'Role',
+      'status': 'Status',
+      'active': 'Active',
+      'inactive': 'Inactive',
+
+      // Help Center
+      'helpCenter': 'Help Center',
+      'callUs': 'Call Us',
+      'emailUs': 'Email Us',
+      'howCanWeHelp': 'How Can We Help You?',
+      'sendMessage': 'Send a message',
+      'describeIssue': 'Describe your issue',
+      'sendMessageBtn': 'Send Message →',
+
+      // Privacy
+      'privacyTitle': 'Privacy Policy',
+      'lastUpdated': 'Last Updated: December 2025',
+
+      // Team
+      'theTeam': 'The Team',
+      'simplifyingInventory': 'Simplifying Inventory for Everyone.',
+      'meetTheMakers': 'Meet the Makers',
+      'supervisedBy': 'Supervised By',
+
+      // Errors
+      'oops': 'Oops!',
+      'somethingWentWrong': "Something went wrong on our end. Don't worry. It's not your fault.",
+      'errorCode': 'Error Code: 500_INTERNAL',
+      'noConnectionMsg': 'Please check your internet settings and try again.',
+      'operationSuccess': 'The operation completed successfully.',
+      'backToHome': 'Back To Home',
+    },
+
+    'ar': {
+      // General
+      'appName': 'مزوني',
+      'tagline': 'تتبع. أدر. انمو.',
+      'version': 'الإصدار 1.0',
+      'cancel': 'إلغاء',
+      'save': 'حفظ',
+      'delete': 'حذف',
+      'edit': 'تعديل',
+      'add': 'إضافة',
+      'search': 'بحث',
+      'confirm': 'تأكيد',
+      'success': 'تمّ بنجاح!',
+      'error': 'خطأ',
+      'loading': 'جاري التحميل...',
+      'noConnection': 'لا يوجد اتصال!',
+      'tryAgain': 'حاول مجدداً',
+      'goHome': 'العودة للرئيسية',
+      'viewAll': 'عرض الكل',
+      'done': 'تم',
+      'back': 'رجوع',
+      'next': 'التالي',
+      'skip': 'تخطي',
+      'getStarted': 'ابدأ الآن',
+      'continue': 'متابعة',
+
+      // Auth
+      'welcomeBack': 'أهلاً بعودتك',
+      'signInSubtitle': 'سجّل دخولك لإدارة مخزونك.',
+      'createAccount': 'أنشئ حسابك لإدارة مخزونك.',
+      'emailOrPhone': 'البريد الإلكتروني أو الهاتف',
+      'email': 'البريد الإلكتروني',
+      'password': 'كلمة المرور',
+      'confirmPassword': 'تأكيد كلمة المرور',
+      'username': 'اسم المستخدم',
+      'forgotPassword': 'نسيت كلمة المرور؟',
+      'login': 'تسجيل الدخول',
+      'signup': 'إنشاء حساب',
+      'orContinueWith': 'أو تابع بـ',
+      'noAccount': 'ليس لديك حساب؟',
+      'haveAccount': 'لديك حساب بالفعل؟',
+      'signUp': 'إنشاء حساب',
+      'resetPassword': 'استعادة كلمة المرور',
+      'sendResetLink': 'إرسال رابط الاستعادة ←',
+      'enterVerificationCode': 'أدخل رمز التحقق',
+      'verificationSent': 'أرسلنا رمزاً مكوناً من 4 أرقام إلى',
+      'verify': 'تحقق',
+      'resendCode': 'لم تستلم الرمز؟ إعادة إرسال',
+      'secureAccount': 'أمّن حسابك',
+      'passwordHint': 'أنشئ كلمة مرور قوية للحفاظ على أمان مخزونك.',
+      'currentPassword': 'كلمة المرور الحالية',
+      'newPassword': 'كلمة المرور الجديدة',
+      'updateSecurity': 'تحديث الأمان',
+
+      // Onboarding
+      'onboard1Title': 'تتبع المخزون بسهولة',
+      'onboard1Desc': 'راقب مستويات المخزون في الوقت الفعلي ولا تنفد من أفضل منتجاتك أبداً.',
+      'onboard2Title': 'تتبع المبيعات بلا عناء',
+      'onboard2Desc': 'سجّل المعاملات فوراً وراقب إيراداتك اليومية بدون صداع الجداول.',
+      'onboard3Title': 'استعرض السجل',
+      'onboard3Desc': 'اطّلع على سجلات تفصيلية لكل عملية بيع وإعادة تخزين. اتخذ قرارات أذكى.',
+
+      // Home
+      'goodMorning': 'صباح الخير،',
+      'goodAfternoon': 'مساء الخير،',
+      'goodEvening': 'مساء النور،',
+      'salesToday': 'مبيعات اليوم',
+      'totalOrders': 'إجمالي الطلبات',
+      'activity': 'النشاط',
+      'quickActions': 'إجراءات سريعة',
+      'insights': 'إحصاءات',
+      'recentActivity': 'النشاط الأخير',
+      'topItem': 'الأكثر مبيعاً',
+      'lowStock': 'مخزون منخفض',
+      'createProduct': 'إضافة منتج',
+      'viewAllProducts': 'عرض كل المنتجات',
+      'cart': 'عربة البيع',
+      'viewReports': 'عرض التقارير',
+      'soldToday': 'مباع اليوم',
+      'itemsNeed': 'يحتاج تخزين',
+
+      // Inventory
+      'inventory': 'المخزون',
+      'searchProducts': 'ابحث عن منتج أو SKU...',
+      'inStock': 'متوفر',
+      'lowStockAlert': 'مخزون منخفض',
+      'outOfStock': 'نفد المخزون',
+      'productDetails': 'تفاصيل المنتج',
+      'viewHistory': 'عرض السجل',
+      'description': 'الوصف',
+      'sellingPrice': 'سعر البيع',
+      'costPrice': 'سعر التكلفة',
+      'skuBarcode': 'الكود / الباركود',
+      'currentQuantity': 'الكمية الحالية',
+      'restock': 'إعادة تخزين',
+      'editProduct': 'تعديل المنتج',
+      'addProduct': 'منتج جديد',
+      'uploadPhoto': 'رفع صورة',
+      'tapToAddImage': 'اضغط لإضافة صورة المنتج',
+      'productName': 'اسم المنتج',
+      'model': 'الموديل',
+      'country': 'البلد',
+      'category': 'الفئة',
+      'selectCategory': 'اختر الفئة',
+      'initialCost': 'التكلفة الأولية',
+      'details': 'التفاصيل',
+      'addDescription': 'أضف وصف المنتج...',
+      'createProduct2': 'إنشاء المنتج',
+      'saveChanges': 'حفظ التغييرات',
+      'deleteProduct': 'حذف المنتج',
+      'confirmDelete': 'هل أنت متأكد من حذف هذا المنتج؟',
+
+      // Restock
+      'restockItem': 'إعادة تخزين',
+      'quantityAdded': 'الكمية المضافة',
+      'costPerUnit': 'سعر التكلفة (للوحدة)',
+      'supplier': 'المورد',
+      'date': 'التاريخ',
+      'newStockCount': 'المخزون الجديد',
+      'totalInvestment': 'إجمالي الاستثمار',
+      'confirmRestock': 'تأكيد التخزين ←',
+
+      // Sales / Cart
+      'sellingList': 'قائمة البيع',
+      'emptyCart': 'القائمة فارغة',
+      'confirmSelling': 'تأكيد البيع ←',
+      'checkout': 'إتمام الشراء',
+      'totalAmount': 'المجموع الكلي',
+      'discount': 'الخصم',
+      'confirmSale': 'تأكيد البيع',
+      'newTransaction': 'معاملة جديدة',
+      'itemDetails': 'تفاصيل المنتج',
+      'transactionDetails': 'تفاصيل المعاملة',
+      'quantity': 'الكمية',
+      'additionalInfo': 'معلومات إضافية',
+      'customerName': 'اسم العميل (اختياري)',
+      'subtotal': 'المجموع',
+
+      // History
+      'recentActivityTitle': 'النشاط الأخير',
+      'all': 'الكل',
+      'sales': 'المبيعات',
+      'purchases': 'المشتريات',
+      'adjustments': 'التعديلات',
+      'history': 'السجل',
+      'totalSold': 'إجمالي المبيع',
+      'avgPrice': 'متوسط السعر',
+      'restockDate': 'التخزين',
+      'saleCompleted': 'تمت عملية البيع',
+      'restockReceived': 'تم استلام التخزين',
+      'profit': 'الربح',
+      'soldBy': 'بواسطة',
+      'addedBy': 'أضافه',
+
+      // Notifications
+      'notifications': 'الإشعارات',
+      'clearAll': 'مسح الكل',
+      'unread': 'غير مقروء',
+      'archived': 'مؤرشف',
+      'unreadAlerts': 'تنبيهات غير مقروءة',
+      'earlier': 'سابقاً',
+      'allCaughtUp': 'تمت قراءة كل الإشعارات',
+      'lowStockAlert2': 'تنبيه مخزون منخفض',
+      'newOrder': 'طلب جديد',
+      'restockSuccess': 'تمت إعادة التخزين',
+      'systemUpdate': 'تحديث النظام',
+      'orderDelivered': 'تم تسليم الطلب',
+
+      // Analytics
+      'analytics': 'التحليلات',
+      'totalRevenue': 'إجمالي الإيرادات',
+      'itemsSold': 'المنتجات المبيعة',
+      'inStockCount': 'في المخزون',
+      'last7Days': 'آخر 7 أيام',
+      'allTime': 'كل الوقت',
+      'last30Days': 'آخر 30 يوم',
+      'salesTrend': 'مسار المبيعات',
+      'bestSellingItems': 'الأكثر مبيعاً',
+      'unitsSold': 'وحدة مبيعة',
+
+      // Suppliers
+      'suppliers': 'الموردون',
+      'activePartners': 'شركاء نشطون',
+      'newSupplier': '+ مورد جديد',
+      'addNewPartner': 'إضافة شريك جديد',
+      'basicInfo': 'معلومات أساسية',
+      'companyName': 'اسم الشركة',
+      'contactPerson': 'اسم جهة الاتصال',
+      'paymentOption': 'طريقة الدفع',
+      'cashOnDelivery': 'الدفع عند الاستلام',
+      'communication': 'التواصل',
+      'whatsappNumber': 'رقم واتساب',
+      'emailAddress': 'البريد الإلكتروني',
+      'savePartner': 'حفظ الشريك',
+
+      // Categories
+      'categories': 'الفئات',
+      'addNew': 'إضافة جديد',
+      'items': 'منتجات',
+      'labelColor': 'لون التسمية',
+      'categoryName': 'اسم الفئة',
+      'saveCategory': 'حفظ الفئة',
+      'addCategory': 'إضافة فئة',
+
+      // Profile
+      'myProfile': 'ملفي الشخصي',
+      'inventoryManager': 'مدير المخزون',
+      'totalSales': 'إجمالي المبيعات',
+      'totalItems': 'المنتجات',
+      'member': 'عضو',
+      'contactInformation': 'معلومات التواصل',
+      'phone': 'الهاتف',
+      'employeeId': 'رقم الموظف',
+      'changePassword': 'تغيير كلمة المرور',
+      'editProfile': 'تعديل الملف',
+      'fullName': 'الاسم الكامل',
+      'jobTitle': 'المسمى الوظيفي',
+
+      // All Sections
+      'allSections': 'جميع الأقسام',
+      'quickRestock': 'تخزين سريع',
+      'settings': 'الإعدادات',
+      'aboutUs': 'عن التطبيق',
+
+      // Settings
+      'appSettings': 'إعدادات التطبيق',
+      'notifications2': 'الإشعارات',
+      'darkMode': 'الوضع الداكن',
+      'currency': 'العملة',
+      'language': 'اللغة',
+      'addStaffUser': 'إضافة موظف جديد',
+      'support': 'الدعم',
+      'helpFaq': 'المساعدة والأسئلة الشائعة',
+      'privacyPolicy': 'سياسة الخصوصية',
+      'contactUs': 'تواصل معنا',
+      'logout': 'تسجيل الخروج',
+      'logoutConfirm': 'هل أنت متأكد من تسجيل الخروج؟',
+      'yesLogout': 'نعم، خروج',
+      'exportInventory': 'تصدير تقرير المخزون',
+      'clearCache': 'مسح الذاكرة المؤقتة',
+
+      // Currency
+      'selectCurrency': 'اختر العملة',
+      'availableCurrencies': 'العملات المتاحة',
+
+      // FAQ
+      'faq': 'الأسئلة الشائعة',
+      'knowMostAsked': 'تعرف على الأسئلة الأكثر شيوعاً',
+      'generalQuestions': 'أسئلة عامة',
+      'inventoryManagement': 'إدارة المخزون',
+      'contactSupport': 'تواصل مع الدعم',
+      'stillNeedHelp': 'تحتاج مساعدة أخرى؟',
+
+      // Staff / Admin
+      'createStaffMember': 'إنشاء موظف جديد',
+      'emailAddress2': 'البريد الإلكتروني',
+      'selectAccessLevel': 'اختر مستوى الصلاحية',
+      'staffRole': 'موظف',
+      'adminRole': 'مدير',
+      'salesOnly': 'مبيعات فقط',
+      'fullAccess': 'صلاحية كاملة',
+      'createAccount2': 'إنشاء الحساب',
+      'credentialsNote': 'سيتم إرسال بيانات الدخول للمستخدم تلقائياً.',
+      'userManagement': 'إدارة المستخدمين',
+      'users': 'المستخدمون',
+      'addUser': 'إضافة مستخدم',
+      'deleteUser': 'حذف مستخدم',
+      'changeRole': 'تغيير الصلاحية',
+      'confirmDeleteUser': 'هل أنت متأكد من حذف هذا المستخدم؟',
+      'roleChanged': 'تم تغيير الصلاحية بنجاح',
+      'userDeleted': 'تم حذف المستخدم بنجاح',
+      'userAdded': 'تم إضافة المستخدم بنجاح',
+      'adminPanel': 'لوحة المدير',
+      'manageUsers': 'إدارة المستخدمين',
+      'role': 'الصلاحية',
+      'status': 'الحالة',
+      'active': 'نشط',
+      'inactive': 'غير نشط',
+
+      // Help Center
+      'helpCenter': 'مركز المساعدة',
+      'callUs': 'اتصل بنا',
+      'emailUs': 'راسلنا',
+      'howCanWeHelp': 'كيف يمكننا مساعدتك؟',
+      'sendMessage': 'أرسل رسالة',
+      'describeIssue': 'اوصف مشكلتك',
+      'sendMessageBtn': 'إرسال الرسالة ←',
+
+      // Privacy
+      'privacyTitle': 'سياسة الخصوصية',
+      'lastUpdated': 'آخر تحديث: ديسمبر 2025',
+
+      // Team
+      'theTeam': 'الفريق',
+      'simplifyingInventory': 'تبسيط إدارة المخزون للجميع.',
+      'meetTheMakers': 'تعرف على الفريق',
+      'supervisedBy': 'تحت إشراف',
+
+      // Errors
+      'oops': 'عذراً!',
+      'somethingWentWrong': 'حدث خطأ من جهتنا. لا تقلق، ليس خطأك.',
+      'errorCode': 'كود الخطأ: 500_INTERNAL',
+      'noConnectionMsg': 'يرجى التحقق من إعدادات الإنترنت والمحاولة مجدداً.',
+      'operationSuccess': 'تمت العملية بنجاح.',
+      'backToHome': 'العودة للرئيسية',
+    },
+  };
+
+  String translate(String key) {
+    final langCode = locale.languageCode;
+    return _strings[langCode]?[key] ?? _strings['en']?[key] ?? key;
+  }
+
+  String get appName => translate('appName');
+  bool get isArabic => locale.languageCode == 'ar';
+}
+
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
+  const _AppLocalizationsDelegate();
+
+  @override
+  bool isSupported(Locale locale) => ['en', 'ar'].contains(locale.languageCode);
+
+  @override
+  Future<AppLocalizations> load(Locale locale) async {
+    return AppLocalizations(locale);
+  }
+
+  @override
+  bool shouldReload(_AppLocalizationsDelegate old) => false;
+}
